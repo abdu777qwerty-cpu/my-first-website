@@ -1,0 +1,107 @@
+<!--
+Сохраните этот файл как index.html и откройте в VS Code.
+Если у вас установлен расширение Live Server — запустите "Go Live" чтобы увидеть сайт в браузере.
+Измените текст, ссылки и фото по своему усмотрению.
+-->
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Визитка - Абдулла Шаршенов</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#6ee7b7;--muted:#94a3b8;--glass: rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(110,231,183,0.06), transparent 8%),
+                  radial-gradient(800px 400px at 90% 90%, rgba(99,102,241,0.04), transparent 10%),
+                  var(--bg);
+      color:#e6eef8;display:flex;align-items:center;justify-content:center;padding:32px;
+    }
+    .card{
+      width:100%;max-width:920px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:16px;padding:28px;display:grid;grid-template-columns:220px 1fr;gap:24px;box-shadow:0 8px 30px rgba(2,6,23,0.7);
+      border:1px solid rgba(255,255,255,0.04);
+    }
+    .photo{
+      width:100%;height:220px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);
+      display:flex;align-items:center;justify-content:center;font-weight:700;font-size:26px;color:#052018;
+      overflow:hidden;position:relative
+    }
+    .photo img{width:100%;height:100%;object-fit:cover}
+    .name{font-size:22px;margin:0 0 6px 0}
+    .role{color:var(--muted);margin:0 0 14px 0;font-size:14px}
+    .bio{margin:0 0 16px 0;line-height:1.45;color:#dceaf6}
+    .links{display:flex;flex-wrap:wrap;gap:10px}
+    .btn{background:var(--glass);padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,0.03);display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:inherit;font-size:14px}
+    .btn svg{width:16px;height:16px;opacity:0.9}
+    .right{display:flex;flex-direction:column;justify-content:space-between}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+    .contact{margin-top:18px}
+    .contact a{display:block;text-decoration:none;color:var(--accent);margin-bottom:6px}
+    .footer{margin-top:18px;color:var(--muted);font-size:13px}
+    @media (max-width:720px){
+      .card{grid-template-columns:1fr;max-width:520px}
+      .photo{height:180px}
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <aside>
+      <div class="photo" aria-hidden="true">Фото
+        <!-- замените на <img src="ваше_фото.jpg" alt="Ваше имя"> -->
+      </div>
+      <p class="footer">"Фронтенд-разработчик / UI"</p>
+    </aside>
+
+    <section class="right">
+      <div>
+        <h1 class="name">Абдулла Шаршенов</h1>
+        <div class="role">Веб‑разработчик • Верстка, HTML/CSS, JS</div>
+        <p class="bio">Начинающий Веб‑разработчик</p>
+
+        <div class="links">
+          <a class="btn" href="abdu777qwerty@gmail.com" title="Написать e‑mail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8.5v7A2.5 2.5 0 0 0 5.5 18h13A2.5 2.5 0 0 0 21 15.5v-7" stroke-linecap="round" stroke-linejoin="round"></path><path d="M21 8.5L12 13 3 8.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            abdu777qwerty@gmail.com
+          </a>
+
+          <a class="btn" href="+996 505 559 837" title="Позвонить">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.86 19.86 0 0 1 3 5.18 2 2 0 0 1 5 3h3a2 2 0 0 1 2 1.72c.12 1.05.36 2.07.7 3.03a2 2 0 0 1-.45 2.11L9.91 11.91a16 16 0 0 0 6.17 6.17l1.05-1.4a2 2 0 0 1 2.11-.45c.96.34 1.98.58 3.03.7A2 2 0 0 1 22 16.92z" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            +996 505 559 837
+          </a>
+
+          <a class="btn" href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="#portfolio">Портфолио</a>
+        </div>
+
+        <div class="contact">
+          <h3 style="margin:14px 0 8px 0">Навыки</h3>
+          <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Responsive</span>
+            <span class="skill">Git</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer">© <span id="year"></span> — Связаться: abdu777qwerty@gmail.com</p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Автоматически подставляем текущий год
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
